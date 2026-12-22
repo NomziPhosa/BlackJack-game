@@ -1,6 +1,3 @@
-# BlackJack-game
-A modular command-line Blackjack game in Python featuring dynamic Ace (11 or 1) score adjustment, automated dealer  draw logic  (&lt;17), and a multi-round replay loop.
-
 # CLI Blackjack (Python)
 
 A command-line implementation of the classic card game Blackjack built in Python. Designed with modular helper functions for card dealing, dynamic score calculation, and end-of-game reporting.
